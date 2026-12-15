@@ -2,7 +2,7 @@
 
 > Détection automatique du score aux fléchettes, en temps réel, sur Raspberry Pi.
 
-> 🔒 **Le code source est privé** (GitLab de l'IUT du Limousin). Ce dépôt présente le projet ;
+> 🔒 **Le code source est privé** (GitLab de l'IUT du Limousin). Ce dépôt présente le projet.
 
 ## Le projet
 
